@@ -131,20 +131,4 @@ b2d () {
 echo "ibase=2; $*" | bc
 }
 
-setup_pyenv () {
-	if [ -z "$1" ]
-        then
-                echo "Usage: setup_pyenv <env-name>"
-                return -1
-        fi
-	export PATH=${PATH}:${HOME}/.local/bin
-	if [ ! -d "${HOME}/Venv/$1" ]
-	then
-		mkdir -p ${HOME}/Venv/$1
-		python3 -m venv ${HOME}/Venv/$1
-	fi
-	source ${HOME}/Venv/$1/bin/activate   # commented out by conda initialize
-	cd $HOME/Venv/$1
-}
-
 export PATH=$HOME/.local/bin:${PATH}
