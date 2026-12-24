@@ -1,0 +1,20 @@
+[general]
+working_directory = "C:\\Users\\dreddy"
+
+[window]
+padding.x = 3
+padding.y = 3
+decorations_theme_variant = "Dark"
+
+[font]
+size = 10.0
+normal.family = "Cascadia Code"
+bold.family = "Cascadia Code"
+italic.family = "Cascadia Code"
+bold_italic.family = "Cascadia Code"
+
+[keyboard]
+bindings = [
+   { key = "N", mods = "Control|Shift", action = "CreateNewWindow" },
+   { key = "L", mods = "Control|Shift", chars = "l" },
+]
